@@ -1,0 +1,546 @@
+{
+ "total": 41.63,
+ "fps": 30,
+ "scenes": [
+  {
+   "id": "s1",
+   "text": "IKEA te manipule. Et c'est fait exprès.",
+   "kw": "manipule",
+   "start": 0.55,
+   "dur": 3.792,
+   "words": [
+    {
+     "text": "IKEA",
+     "offset": 0.095458,
+     "duration": 0.477291
+    },
+    {
+     "text": "te",
+     "offset": 0.584083,
+     "duration": 0.113625
+    },
+    {
+     "text": "manipule",
+     "offset": 0.709083,
+     "duration": 0.579541
+    },
+    {
+     "text": "Et",
+     "offset": 2.068166,
+     "duration": 0.125
+    },
+    {
+     "text": "c'est",
+     "offset": 2.204541,
+     "duration": 0.147708
+    },
+    {
+     "text": "fait",
+     "offset": 2.363625,
+     "duration": 0.136375
+    },
+    {
+     "text": "exprès",
+     "offset": 2.511375,
+     "duration": 0.477291
+    }
+   ],
+   "end": 4.342
+  },
+  {
+   "id": "s2",
+   "text": "Le parcours moyen dans un IKEA, c'est 2 kilomètres à pied.",
+   "kw": "2 kilomètres",
+   "start": 4.722,
+   "dur": 3.888,
+   "words": [
+    {
+     "text": "Le",
+     "offset": 0.095458,
+     "duration": 0.181833
+    },
+    {
+     "text": "parcours",
+     "offset": 0.288625,
+     "duration": 0.363625
+    },
+    {
+     "text": "moyen",
+     "offset": 0.663625,
+     "duration": 0.284083
+    },
+    {
+     "text": "dans",
+     "offset": 0.959083,
+     "duration": 0.102291
+    },
+    {
+     "text": "un",
+     "offset": 1.072708,
+     "duration": 0.136375
+    },
+    {
+     "text": "IKEA",
+     "offset": 1.220458,
+     "duration": 0.477291
+    },
+    {
+     "text": "c'est",
+     "offset": 1.947708,
+     "duration": 0.147708
+    },
+    {
+     "text": "2 kilomètres",
+     "offset": 2.106833,
+     "duration": 0.579499
+    },
+    {
+     "text": "à",
+     "offset": 2.697708,
+     "duration": 0.045458
+    },
+    {
+     "text": "pied",
+     "offset": 2.754541,
+     "duration": 0.329541
+    }
+   ],
+   "end": 8.61
+  },
+  {
+   "id": "s3",
+   "text": "Un seul chemin, forcé. Impossible d'aller droit au rayon qui t'intéresse.",
+   "kw": "forcé",
+   "start": 8.99,
+   "dur": 5.328,
+   "words": [
+    {
+     "text": "Un",
+     "offset": 0.095458,
+     "duration": 0.159083
+    },
+    {
+     "text": "seul",
+     "offset": 0.265916,
+     "duration": 0.193166
+    },
+    {
+     "text": "chemin",
+     "offset": 0.470458,
+     "duration": 0.352291
+    },
+    {
+     "text": "forcé",
+     "offset": 1.095458,
+     "duration": 0.5
+    },
+    {
+     "text": "Impossible",
+     "offset": 2.375,
+     "duration": 0.579541
+    },
+    {
+     "text": "d'aller",
+     "offset": 2.965916,
+     "duration": 0.181833
+    },
+    {
+     "text": "droit",
+     "offset": 3.159083,
+     "duration": 0.227291
+    },
+    {
+     "text": "au",
+     "offset": 3.397708,
+     "duration": 0.068166
+    },
+    {
+     "text": "rayon",
+     "offset": 3.477291,
+     "duration": 0.25
+    },
+    {
+     "text": "qui",
+     "offset": 3.738625,
+     "duration": 0.136375
+    },
+    {
+     "text": "t'intéresse",
+     "offset": 3.886375,
+     "duration": 0.659083
+    }
+   ],
+   "end": 14.318
+  },
+  {
+   "id": "s4",
+   "text": "Les flèches te font traverser tout le showroom. Chaque fois.",
+   "kw": "tout",
+   "start": 14.698,
+   "dur": 4.272,
+   "words": [
+    {
+     "text": "Les",
+     "offset": 0.095458,
+     "duration": 0.193166
+    },
+    {
+     "text": "flèches",
+     "offset": 0.3,
+     "duration": 0.272708
+    },
+    {
+     "text": "te",
+     "offset": 0.584083,
+     "duration": 0.125
+    },
+    {
+     "text": "font",
+     "offset": 0.720458,
+     "duration": 0.136375
+    },
+    {
+     "text": "traverser",
+     "offset": 0.868166,
+     "duration": 0.5
+    },
+    {
+     "text": "tout",
+     "offset": 1.379541,
+     "duration": 0.136375
+    },
+    {
+     "text": "le",
+     "offset": 1.527291,
+     "duration": 0.090916
+    },
+    {
+     "text": "showroom",
+     "offset": 1.629541,
+     "duration": 0.488625
+    },
+    {
+     "text": "Chaque",
+     "offset": 2.897708,
+     "duration": 0.272708
+    },
+    {
+     "text": "fois",
+     "offset": 3.181833,
+     "duration": 0.295458
+    }
+   ],
+   "end": 18.97
+  },
+  {
+   "id": "s5",
+   "text": "D'abord les pièces témoins : tu projettes ta vie dans chaque salon.",
+   "kw": "projettes",
+   "start": 19.35,
+   "dur": 3.768,
+   "words": [
+    {
+     "text": "D'abord",
+     "offset": 0.095458,
+     "duration": 0.375
+    },
+    {
+     "text": "les",
+     "offset": 0.481833,
+     "duration": 0.090916
+    },
+    {
+     "text": "pièces",
+     "offset": 0.584083,
+     "duration": 0.227291
+    },
+    {
+     "text": "témoins",
+     "offset": 0.822708,
+     "duration": 0.363625
+    },
+    {
+     "text": "tu",
+     "offset": 1.470458,
+     "duration": 0.113625
+    },
+    {
+     "text": "projettes",
+     "offset": 1.595458,
+     "duration": 0.386375
+    },
+    {
+     "text": "ta",
+     "offset": 1.993166,
+     "duration": 0.136375
+    },
+    {
+     "text": "vie",
+     "offset": 2.140916,
+     "duration": 0.125
+    },
+    {
+     "text": "dans",
+     "offset": 2.277291,
+     "duration": 0.125
+    },
+    {
+     "text": "chaque",
+     "offset": 2.413625,
+     "duration": 0.215916
+    },
+    {
+     "text": "salon",
+     "offset": 2.640916,
+     "duration": 0.340916
+    }
+   ],
+   "end": 23.118
+  },
+  {
+   "id": "s6",
+   "text": "Ensuite le restaurant : tu restes plus longtemps, donc tu achètes plus.",
+   "kw": "plus longtemps",
+   "start": 23.498,
+   "dur": 4.392,
+   "words": [
+    {
+     "text": "Ensuite",
+     "offset": 0.095458,
+     "duration": 0.397708
+    },
+    {
+     "text": "le",
+     "offset": 0.504541,
+     "duration": 0.079541
+    },
+    {
+     "text": "restaurant",
+     "offset": 0.595458,
+     "duration": 0.488625
+    },
+    {
+     "text": "tu",
+     "offset": 1.3,
+     "duration": 0.136375
+    },
+    {
+     "text": "restes",
+     "offset": 1.447708,
+     "duration": 0.272708
+    },
+    {
+     "text": "plus",
+     "offset": 1.731833,
+     "duration": 0.136375
+    },
+    {
+     "text": "longtemps",
+     "offset": 1.879541,
+     "duration": 0.375
+    },
+    {
+     "text": "donc",
+     "offset": 2.504541,
+     "duration": 0.193166
+    },
+    {
+     "text": "tu",
+     "offset": 2.709083,
+     "duration": 0.136375
+    },
+    {
+     "text": "achètes",
+     "offset": 2.856833,
+     "duration": 0.272708
+    },
+    {
+     "text": "plus",
+     "offset": 3.140916,
+     "duration": 0.465916
+    }
+   ],
+   "end": 27.89
+  },
+  {
+   "id": "s7",
+   "text": "Et à la sortie, le hot dog à 1 euro : la récompense qui te fait revenir.",
+   "kw": "1 euro",
+   "start": 28.27,
+   "dur": 4.656,
+   "words": [
+    {
+     "text": "Et",
+     "offset": 0.095458,
+     "duration": 0.136375
+    },
+    {
+     "text": "à",
+     "offset": 0.243166,
+     "duration": 0.0227079
+    },
+    {
+     "text": "la",
+     "offset": 0.277291,
+     "duration": 0.102291
+    },
+    {
+     "text": "sortie",
+     "offset": 0.390916,
+     "duration": 0.443166
+    },
+    {
+     "text": "le",
+     "offset": 1.095458,
+     "duration": 0.136375
+    },
+    {
+     "text": "hot",
+     "offset": 1.243166,
+     "duration": 0.125
+    },
+    {
+     "text": "dog",
+     "offset": 1.379541,
+     "duration": 0.193166
+    },
+    {
+     "text": "à",
+     "offset": 1.584083,
+     "duration": 0.079541
+    },
+    {
+     "text": "1 euro",
+     "offset": 1.675,
+     "duration": 0.3977069
+    },
+    {
+     "text": "la",
+     "offset": 2.345458,
+     "duration": 0.090916
+    },
+    {
+     "text": "récompense",
+     "offset": 2.447708,
+     "duration": 0.488625
+    },
+    {
+     "text": "qui",
+     "offset": 2.947708,
+     "duration": 0.113625
+    },
+    {
+     "text": "te",
+     "offset": 3.072708,
+     "duration": 0.113625
+    },
+    {
+     "text": "fait",
+     "offset": 3.197708,
+     "duration": 0.113625
+    },
+    {
+     "text": "revenir",
+     "offset": 3.322708,
+     "duration": 0.545458
+    }
+   ],
+   "end": 32.926
+  },
+  {
+   "id": "s8",
+   "text": "Résultat : 6 achats sur 10 n'étaient pas prévus.",
+   "kw": "6 sur 10",
+   "start": 33.306,
+   "dur": 3.408,
+   "words": [
+    {
+     "text": "Résultat",
+     "offset": 0.095458,
+     "duration": 0.602291
+    },
+    {
+     "text": "6 achats",
+     "offset": 0.970458,
+     "duration": 0.443166
+    },
+    {
+     "text": "sur",
+     "offset": 1.425,
+     "duration": 0.193166
+    },
+    {
+     "text": "10",
+     "offset": 1.629541,
+     "duration": 0.215916
+    },
+    {
+     "text": "n'étaient",
+     "offset": 1.856833,
+     "duration": 0.227291
+    },
+    {
+     "text": "pas",
+     "offset": 2.095458,
+     "duration": 0.125
+    },
+    {
+     "text": "prévus",
+     "offset": 2.231833,
+     "duration": 0.375
+    }
+   ],
+   "end": 36.714
+  },
+  {
+   "id": "s9",
+   "text": "Abonne-toi, et commente IKEA pour la partie 2.",
+   "kw": "IKEA",
+   "start": 37.094,
+   "dur": 3.336,
+   "words": [
+    {
+     "text": "Abonne-toi",
+     "offset": 0.095458,
+     "duration": 0.602291
+    },
+    {
+     "text": "et",
+     "offset": 0.981833,
+     "duration": 0.045458
+    },
+    {
+     "text": "commente",
+     "offset": 1.038625,
+     "duration": 0.329541
+    },
+    {
+     "text": "IKEA",
+     "offset": 1.379541,
+     "duration": 0.386375
+    },
+    {
+     "text": "pour",
+     "offset": 1.777291,
+     "duration": 0.136375
+    },
+    {
+     "text": "la",
+     "offset": 1.925,
+     "duration": 0.068166
+    },
+    {
+     "text": "partie",
+     "offset": 2.004541,
+     "duration": 0.295458
+    },
+    {
+     "text": "2",
+     "offset": 2.311375,
+     "duration": 0.238625
+    }
+   ],
+   "end": 40.43
+  }
+ ]
+}
